@@ -1,5 +1,8 @@
 # gpuwhy
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Its successor is [RustWhy](https://github.com/Ninso112/rustwhy), which combines this and other diagnostic tools in a single binary. Use `rustwhy gpu` instead of `gpuwhy`.
+
 `gpuwhy` is a lightweight Linux command-line tool that helps you understand why your GPU is idle or overloaded. It samples GPU utilization, memory usage, temperature, and per-process activity (where available), then prints a concise overview so you can see which applications are using your GPU and whether it is a performance bottleneck.
 
 ## Problem
